@@ -2,3 +2,7 @@
 
 ## Einführung
 
+## TOC
+
+[[Basis - Variablen - Datentypen]]
+
