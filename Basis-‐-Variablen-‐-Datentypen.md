@@ -14,4 +14,12 @@ Bei **let** können Variablen später neu zugewiesen werden, während **const** 
 | *global scope*           | *block scope* | *block scope* |
 
 Ein weiterer Unterschied ist der **Gültigkeitsbereich** der deklarierten Variable. 
+
+>❗ **Wichtig: Die richtige Wahl des Gültigkeitsbereichs**  
+> Ein Gültigkeitsbereich sollte immer so klein wie möglich sein. Nur wenn eine Variable von mehreren Funktionen und/oder Blöcken genutzt  
+> wird, werden diese außerhalb definiert.
+
+#### ✏️Weitere Hinweise
+Variablennamen beginnen immer mit einem Buchstaben. Darauf können dann weitere Buchstaben, Ziffern oder ein Unterstrich folgen. Mit der Kamel-Schreibweise verbessert sich die Lesbarkeit. Z.B. PreisProStück.
+Mit englischen Begriffen können Umlaute wie ä, ö und ü vermieden werden.
 Let und const begrenzen die Gültigkeit immer auf den zugehörigen Block, in dem die Variable deklariert wurde. Z. B. eine Variable, die innerhalb einer if-Anweisung eingeführt wurde, lässt sich außerhalb nicht verwenden. Der zugehörige Block ist immer durch ein geschweiftes Klammerpaar zu erkennen, das zu der Ebene gehört, in der die Variable deklariert wurde. 
