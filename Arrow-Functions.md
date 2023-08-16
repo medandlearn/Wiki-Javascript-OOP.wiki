@@ -27,4 +27,8 @@ document.write('<br>');
 document.write(sum2(4,5));
 
 ```
+#### Vorteile und Grenzen von Arrow-Functions
+Arrow-Funktionen führen zu gut lesbaren Code und mehr Übersicht. 
+Sie können aber nicht überall verwandt werden. Z.B. Im Kontext der Objektorientierung können [[Methoden]] und [[Konstruktoren]] nicht mit dieser Syntax geschrieben werden. Sollen jedoch [[Arrays]] verarbeitet werden, so sind Arrow-Funktionen eine gute Wahl.
 
+[Weitere Informationen](https://www.codingninjas.com/studio/library/arrow-functions-in-javascript)
