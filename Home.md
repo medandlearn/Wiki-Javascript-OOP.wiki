@@ -10,6 +10,10 @@
 [[Templater-Strings]]  
 [[Arrow-Functions]]  
 
+### Objektorientierung in Javascript
+[[Objekte erstellen und ändern]]
+[[Klassen]]
+
 ### HTML und CSS
 
 ### Tools und Hilfen rund um die Programmierung mit Javascript
