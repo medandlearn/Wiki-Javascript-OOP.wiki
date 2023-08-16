@@ -11,7 +11,7 @@
 [[Arrow-Functions]]  
 
 ### Objektorientierung in Javascript
-[[Objekte erstellen und ändern]]
+[[Objekte erstellen und ändern]]  
 [[Klassen]]
 
 ### HTML und CSS
