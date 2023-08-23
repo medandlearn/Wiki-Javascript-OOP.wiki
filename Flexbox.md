@@ -8,11 +8,13 @@ Flexbox (Flexibles Box Layout) ist ein Layout-Modell, das die Ausrichtung, Reihe
 
 ![Schaubild für die Layouteigenschaften von Flexbox-Content](https://github.com/medandlearn/Wiki-Javascript-OOP/blob/main/images/Flexbox-layout-2023-08-23.png)
 
+Entlang der Hauptrichtung sind alle Items entlang einer Perlenschnur gezogen, daher kann man auch nicht ein einzelne item positionieren (denn dann könnten dort ja schon Items i mWeg sein. Das ist der Grund, warum es keine justify-items gibt. Entlang der Kreuzrichtung hingegen ist kein weiteres Element angeordnet, daher lassen sich hier auch einzelne Items positionieren. 
+
 **Eigenschaften `flex-wrap` und `justify-content`:**
 
 1. **`flex-wrap`:** Diese Eigenschaft bestimmt, ob Flex-Elemente in einer einzigen Zeile oder in mehreren Zeilen angeordnet werden, wenn der Platz im Container nicht ausreicht.
     
-2. **`justify-content`:** Diese Eigenschaft definiert, wie Flex-Elemente innerhalb eines Containers horizontal ausgerichtet werden.
+2. **`justify-content`:** Diese Eigenschaft definiert, wie Flex-Elemente innerhalb eines Containers entlang der Hauptachse ausgerichtet werden. Wenn keine flex-direction vorgegeben ist, ist die Hauptrichtung immer zeilenweise. 
     
 
 **Beispiel: Navbar mit Flexbox** s. [[Header mit Navigation]]
