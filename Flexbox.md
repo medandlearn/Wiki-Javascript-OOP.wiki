@@ -6,6 +6,8 @@ Mit Flexbox lassen sich komplexe Layouts auf einfache Weise erstellen und Elemen
 
 Flexbox (Flexibles Box Layout) ist ein Layout-Modell, das die Ausrichtung, Reihenfolge und Größenverteilung von Elementen in einem Container oder Block-Element  steuert. Es ermöglicht, komplexe Layout-Herausforderungen zu bewältigen, Flexbox verwendet Container- und Elementeigenschaften, um die Anordnung zu definieren.
 
+![Schaubild für die Layouteigenschaften von Flexbox-Content](images/Flexbox 2023-08-23 21.42.15.excalidraw.png)
+
 **Eigenschaften `flex-wrap` und `justify-content`:**
 
 1. **`flex-wrap`:** Diese Eigenschaft bestimmt, ob Flex-Elemente in einer einzigen Zeile oder in mehreren Zeilen angeordnet werden, wenn der Platz im Container nicht ausreicht.
