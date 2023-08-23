@@ -1,5 +1,7 @@
 ### Erstellen eines Header-Navigationsmenüs mit Flexbox in JavaScript
 
+Erläuterungen zum grundsätzlichen Umgang mit Flexbox finden Sie hier: [[Flexbox]].
+
 Angenommen eine Webseite hat die  Unterseiten  `index.html`, `neu.html` und `cart.html` und wir möchten zwischen diesen Seiten hin und her navigieren.  Zu diesem Zweck wird oft mit einer **ungeordnete Liste (`<ul>`)** gearbeitet, um die Navigationselemente darzustellen, und **Flexbox**, um das Layout zu gestalten.
 
 #### Schritt 1: HTML-Struktur erstellen
@@ -78,4 +80,17 @@ Diese css-Anweisung sorgt zusammen mit dem Script dafür, dass der aktive Link a
 Nutzen Sie die Suche, AI und/oder den Debugger und analysieren Sie diesen Code so, dass Sie sich möglichst viel erklären können. Formulieren Sie Fragen zu allen Dingen, die Ihnen unklar bleiben. 
 
 ✏️ NUn könne nSie weitere Anpassungen wür Ihren Shop vornehmen. Sie können im Header auch noch ein Logo und/oder ein Hintergrundbild erstellen und können auch den Font anpassen.
+Für das Logo können Sie mit marign auto arbeiten, wenn das logo ganz links und die Navigationselemente rechtsangeordnet werden sollen. Mit gap können Sie die Abstände zwischen den Items angeben, z.B. so:
+```css
+  ul {
+    display: flex;
+    gap: 15px;
+  }
+  li.logo {
+    margin-right: auto;
+  }
+```
+
+
+
 
