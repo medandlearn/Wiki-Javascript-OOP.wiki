@@ -1,1 +1,1 @@
-Wiki der GW22A BOR - Schulprojekt - Stand: 2023-08-14
+Wiki der GW22A BOR - Schulprojekt - Stand: 2023-08-30
