@@ -1,4 +1,4 @@
-## Arrays
+## Arraymethoden
 Angenommen, wir haben das oben genannte Array `articles`:
 
 ```js
@@ -21,7 +21,7 @@ const articles = [     {
 	} ];`
 ```
 
-1. **Zugriff auf Array-Elemente:**
+### 1. **Zugriff auf Array-Elemente:**
     
    Auf die Elemente eines Arrays kann man über die Position im Array den sogenannten  Index zugreifen. Der Index beginnt bei 0 für das erste Element.
     
@@ -31,7 +31,7 @@ const articles = [     {
     ```
     
     
-2. **Ermitteln der Länge des Arrays:**
+### 2. **Ermitteln der Länge des Arrays:**
     
     Die Länge eines Arrays kannst mit der `length`-Eigenschaft ermittelt werden.
     
@@ -41,12 +41,12 @@ const articles = [     {
    ```
 
   
-3. **`forEach`-Funktion:**
+### 3. **`forEach`-Funktion:**
     Die `forEach`-Funktion führt eine übergebene Funktion für jedes Element im Array aus.
     ```js
     articles.forEach(article => {     console.log(article.prodName); }); // Ausgabe: // airSole // airStride // flexNew`
     ```
-4. **`map`-Funktion:**
+### 4. **`map`-Funktion:**
     Die `map`-Funktion erstellt ein neues Array, indem sie eine übergebene Funktion auf jedes Element anwendet und das Ergebnis speichert. D.h. das Array wird  gemäß der übergebenen Funktion in ein neues Array **transformiert** . Dabei bleibt die ursprüngliche Länge erhalten.
     ```js
     const productNames = articles.map(article => article.prodName);
@@ -57,7 +57,7 @@ const articles = [     {
 ##### ✏️ ToDo 1
 Schreibe den Beispielcode so um, dass stattdessen nur die Preise ausgegeben werden. Diese sollen jedoch um 5% erhöht werden gegenüber den Ausgangswerten. 
     
-5. **`reduce`-Funktion:**
+### 5. **`reduce`-Funktion:**
    Die `reduce`-Funktion reduziert ein Array auf einen einzelnen Wert, indem sie eine kumulative Funktion auf jedes Element anwendet.
     
    ```js
@@ -68,7 +68,7 @@ Schreibe den Beispielcode so um, dass stattdessen nur die Preise ausgegeben werd
 
 
     
-6. **`filter`-Funktion:**
+### 6. **`filter`-Funktion:**
     
     Die `filter`-Funktion erstellt ein neues Array, das nur die Elemente enthält, die eine gegebene Bedingung erfüllen. 
     
