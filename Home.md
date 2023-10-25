@@ -17,7 +17,7 @@
 
 ### Speichern im LocalStorage
 [[Was ist ein localStorage]]
-[[speichern]]
+[[Werte im local storage speichern]]
 [[Daten einlesen]]
 
 ### HTML und CSS
