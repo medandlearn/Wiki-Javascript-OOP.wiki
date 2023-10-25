@@ -16,9 +16,9 @@
 [[Klassen]]
 
 ### Speichern im LocalStorage
-[[Was ist ein localStorage]]
-[[Werte im local storage speichern]]
-[[Daten einlesen]]
+ [[Was ist ein localStorage]]
+ [[Werte im local storage speichern]]
+ [[Daten einlesen]]
 
 ### HTML und CSS
 [[Flexbox]]  
