@@ -15,6 +15,11 @@
 [[Objekte erstellen und ändern]]  
 [[Klassen]]
 
+### Speichern im LocalStorage
+[[Was ist ein localStorage]]
+[[speichern]]
+[[Daten einlesen]]
+
 ### HTML und CSS
 [[Flexbox]]  
 
