@@ -15,7 +15,7 @@
 [[Objekte erstellen und ändern]]  
 [[Klassen]]
 
-### Speichern im LocalStorage
+### Speichern im LocalStorage 
  [[Was ist ein localStorage]]
  [[Werte im local storage speichern]]
  [[Daten einlesen]]
