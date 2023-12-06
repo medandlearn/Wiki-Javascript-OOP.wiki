@@ -16,7 +16,7 @@
 [[Klassen]]
 
 ### Mit Javascript auf HTML-Dokumente zugreifen und diese auch verändern
-[[document]]
+[[DOM-Manipulation]]
 
 ### Speichern im LocalStorage 
  [[Was ist ein localStorage]]
