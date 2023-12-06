@@ -17,7 +17,7 @@ Hierzu muss das Script den Button "kennen". Hierzu wird die DOM-Schnittstelle ve
 </html>
 ```
 
-``js
+```js
 document.getElementById("newProductButton").addEventListener("click", showNewProduct);
 
 function showNewProduct() {
@@ -31,7 +31,7 @@ function showNewProduct() {
 
 
 
-* ```document.getElementById```: Gibt das Element mit der angegebenen ID zurück.
+* `document.getElementById`: Gibt das Element mit der angegebenen ID zurück.
 * `document.SelectByClass`: Gibt eine Liste von Elementen zurück, die der angegebenen Klasse entsprechen.
 * `document.createElement`: Erstellt ein neues Element.
 * `parentNode`: Gibt das Elternelement des angegebenen Elements zurück.
