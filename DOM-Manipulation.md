@@ -1,6 +1,6 @@
 Auf ein HTML-Dokument zuzugreifen, um Elemente zu manipulieren:
 
-Zunächst ein Beispiel, dasshäufig vorkommt. Auf das Klicken eines Buttons soll im Code reagiert werden. 
+Zunächst ein Beispiel, welches häufig vorkommt. Auf das Klicken eines Buttons soll im Code reagiert werden. 
 Hierzu muss das Script den Button "kennen". Hierzu wird die DOM-Schnittstelle verwendet. 
 
 ```html
