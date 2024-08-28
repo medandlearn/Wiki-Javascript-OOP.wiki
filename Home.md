@@ -37,6 +37,8 @@ Dieses WIKI enthält Informationen die auch teilweise mit ChatGPT erzeugt wurden
 
 ### Asynchrone Programmierung / Zugriff auf externe Daten
 - [[http]]
-- [[fetch async await]]
+- [[fetch async await]] 
+    - [[try catch]] (Fehlerbehandlung)
+
 
 
