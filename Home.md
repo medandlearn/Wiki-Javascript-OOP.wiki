@@ -33,3 +33,8 @@
 ### Anwendungssituationen und ihre Programmierung
 [[Header mit Navigation]]
 
+### Asynchrone Programmierung / Zugriff auf externe Daten
+ [[http]]
+ [[fetch async await]]
+
+
