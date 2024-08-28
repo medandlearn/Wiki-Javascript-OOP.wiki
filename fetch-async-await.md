@@ -63,7 +63,8 @@ fetchUserData();
 Es wartet auf ein Promise (Versprechen).
 Es bewirkt, dass die asynchrone Funktion pausiert wird, bis das Versprechen aufgelöst wird (resolve) oder ein Fehler auftritt.
 - Auch vor der Umwandlung der Antwort in JSON verwenden wir `await`.
-- Falls ein Fehler auftritt, wird dieser im `[[try]]`/`catch`-Block behandelt.
+- Falls ein Fehler auftritt, wird dieser im `try`/`catch`-Block behandelt.
+s. [[try catch]].
 
 ### Vorteile von `async`/`await` gegenüber `.then`
 
