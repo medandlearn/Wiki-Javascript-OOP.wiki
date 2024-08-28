@@ -1,5 +1,7 @@
 # Welcome to the Wiki-Javascript-OOP wiki!
 
+Dieses WIKI enthält Informationen die auch teilweise mit ChatGPT erzeugt wurden. Texte und BEispiele wurden jeweils geprüft und auch verändert.
+
 ## Einführung
 
 ## TOC
